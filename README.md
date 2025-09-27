@@ -38,7 +38,7 @@ To check if it's installed correctly, open a **new** terminal and type `ffmpeg -
 1.  **Get the Script**
     * Clone this repository:
         ```bash
-        git clone [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git)
+        git clone https://github.com/lasupremo/mov-to-mp4-converter.git
         ```
     * Or, just download the `convert_videos.py` file.
 
